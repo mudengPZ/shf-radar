@@ -3,7 +3,7 @@
    ---------------------------------------------------------------------
    范围：平成 20 位主骑 × S.H.Figuarts（真骨雕制法 / 普通 SHF）
 
-   共 73 个型号、246 条商品报价、覆盖 20 位主骑。
+   共 73 个型号、243 条商品报价、覆盖 20 位主骑。
 
    数据口径
      ① 型号名、所属作品、版本（55th / 20th / 生存形态…）来自万代公开资料。
@@ -17,7 +17,7 @@
         显示文字占位封面，不冒充实物照片；图片来源须可核查。
 
    汇率：100 日元 ≈ 4.75 元（2026-11 近似）
-   真实抓取已合并：141 条在售报价覆盖 53 个型号，抓取于 2026-12-04 11:00，来源 XIANYU。
+   真实抓取已合并：138 条在售报价覆盖 53 个型号，抓取于 2026-12-05 03:34，来源 XIANYU。
       live=true 的条目为真实在售、带商品链接；其余型号仍为参考样本。
    ===================================================================== */
 
@@ -1721,6 +1721,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1104511481286.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -1738,6 +1739,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1103774810519.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -1755,6 +1757,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1047107485689.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -1772,6 +1775,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1054034317187.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -1787,7 +1791,7 @@ const ITEMS = [
     "itemUrl": "https://www.goofish.com/item?id=1094639122772",
     "area": "广东",
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
-    "fetchedAt": "2026-12-04 11:00",
+    "fetchedAt": "2026-12-05 03:34",
     "image": "models/live/1094639122772.jpg",
     "live": true
   },
@@ -1804,42 +1808,8 @@ const ITEMS = [
     "itemUrl": "https://www.goofish.com/item?id=1103601441891",
     "area": "山东",
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
-    "fetchedAt": "2026-12-04 11:00",
+    "fetchedAt": "2026-12-05 03:34",
     "image": "models/live/1103601441891.jpg",
-    "live": true
-  },
-  {
-    "modelKey": "agito-trinity",
-    "platform": "XIANYU",
-    "title": "包邮假面骑士亚极陀三合一真骨雕，三位一体真骨雕，，发前指哪拍 哪发货后不退换，避免纠纷默认烂盒，标价包邮非偏远需要可以直接拍专业打包 不用怕盒损",
-    "price": 388,
-    "shipping": 0,
-    "condition": "二手",
-    "official": true,
-    "shopName": "假面买买买",
-    "wantCount": 0,
-    "itemUrl": "https://www.goofish.com/item?id=1105417545146",
-    "area": "河北",
-    "shippingNote": "闲鱼列表不含运费，以商品页为准",
-    "fetchedAt": "2026-12-04 11:00",
-    "image": "models/live/1105417545146.jpg",
-    "live": true
-  },
-  {
-    "modelKey": "agito-trinity",
-    "platform": "XIANYU",
-    "title": "万代 SHF真骨雕 假面骑士亚极陀 三位一体形态 日版正品 带原装盒 全新未拆封默认盒损 普快包邮本地可自提",
-    "price": 440,
-    "shipping": 0,
-    "condition": "全新",
-    "official": true,
-    "shopName": "忧郁大蟑螂",
-    "wantCount": 0,
-    "itemUrl": "https://www.goofish.com/item?id=1103105247085",
-    "area": "江苏",
-    "shippingNote": "闲鱼列表不含运费，以商品页为准",
-    "fetchedAt": "2026-12-04 11:00",
-    "image": "models/live/1103105247085.jpg",
     "live": true
   },
   {
@@ -1857,7 +1827,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-03 21:36",
     "image": "models/live/890561407342.jpg",
-    "carriedFrom": "2026-12-03 21:36",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -1875,6 +1845,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1061278986589.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -1892,6 +1863,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1105454241098.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -1909,6 +1881,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1049787791641.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -1926,6 +1899,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1104125434809.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -1943,6 +1917,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1105250801874.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -2104,6 +2079,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1066407225675.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -2121,6 +2097,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/914981358932.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -2138,6 +2115,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/965318613307.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -2155,6 +2133,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1067362948430.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -2292,6 +2271,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1100542614054.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -2309,6 +2289,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/699537393243.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -2326,7 +2307,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-02 17:23",
     "image": "models/live/1104924441928.jpg",
-    "carriedFrom": "2026-12-03 21:36",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -2344,6 +2325,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/978746266896.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -2361,6 +2343,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1103343796510.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -2378,6 +2361,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1034311028925.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -2395,6 +2379,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1104378616522.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -2412,6 +2397,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1085553577272.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -2429,6 +2415,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1070816722453.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -2446,6 +2433,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/757213043137.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -2463,6 +2451,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1101496284629.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -2480,6 +2469,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/988730200550.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -2497,6 +2487,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1061875611883.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -2574,6 +2565,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1095339930941.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -2591,6 +2583,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1056588868915.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -2608,6 +2601,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1096801345752.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -2625,6 +2619,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1060393773486.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -2642,6 +2637,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/849843978184.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -2659,6 +2655,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/964909118896.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -2676,6 +2673,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1071848383610.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -2693,6 +2691,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1032126154054.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -2710,6 +2709,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/966690364986.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -2775,18 +2775,18 @@ const ITEMS = [
   {
     "modelKey": "faiz-accel",
     "platform": "XIANYU",
-    "title": "羔达模型真骨雕假面骑士高能钢斗剧中版改件 高能钢斗改件套装：图1头角，胸甲，完整高钢腰带+加速虫（打包体型改件另加70）      可搭配最近出货的wd`ko钢斗使用             感兴趣可以关注一波",
-    "price": 180,
+    "title": "万代真骨雕假面骑士Faiz加速形态 2024魂会场限定日版 全配无损 都是原装 有点盒损最后一张图有中奖，一道很浅的划痕关注包邮顺丰",
+    "price": 920,
     "shipping": 0,
     "condition": "二手",
     "official": true,
-    "shopName": "羔达",
+    "shopName": "挪威稳重的拟棘皮鱼",
     "wantCount": 0,
-    "itemUrl": "https://www.goofish.com/item?id=709846551984",
-    "area": "广东",
+    "itemUrl": "https://www.goofish.com/item?id=1105726012557",
+    "area": "山东",
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
-    "fetchedAt": "2026-12-04 11:00",
-    "image": "models/live/709846551984.jpg",
+    "fetchedAt": "2026-12-05 03:34",
+    "image": "models/live/1105726012557.jpg",
     "live": true
   },
   {
@@ -2864,6 +2864,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1104160798554.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -2879,25 +2880,42 @@ const ITEMS = [
     "itemUrl": "https://www.goofish.com/item?id=1100838153185",
     "area": "江苏",
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
-    "fetchedAt": "2026-12-04 11:00",
+    "fetchedAt": "2026-12-05 03:34",
     "image": "models/live/1100838153185.jpg",
     "live": true
   },
   {
     "modelKey": "faiz-shf",
     "platform": "XIANYU",
-    "title": "万代+假面骑士Faiz+555+加速形态+shf+1.0 全配无损 盒说全 关节紧 成色不错 如图 普快包邮",
-    "price": 230,
+    "title": "万代SHF假面骑士555 Faiz爆裂，全配无损，盒说齐全， 部分地方有补过色，详情看图，盒子破旧内容完好，所见即所得，非偏远普快包邮。  ⭐注意事项 ＊个人闲置，年代久远默认烂盒，没有售后，不能接受请不要拍下。 ＊不支",
+    "price": 220,
     "shipping": 0,
     "condition": "二手",
     "official": true,
-    "shopName": "老许特摄玩具店",
+    "shopName": "静呐i",
     "wantCount": 0,
-    "itemUrl": "https://www.goofish.com/item?id=1008260425966",
-    "area": "河南",
+    "itemUrl": "https://www.goofish.com/item?id=1092751837091",
+    "area": "广东",
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
-    "fetchedAt": "2026-12-04 11:00",
-    "image": "models/live/1008260425966.jpg",
+    "fetchedAt": "2026-12-05 03:34",
+    "image": "models/live/1092751837091.jpg",
+    "live": true
+  },
+  {
+    "modelKey": "faiz-shf",
+    "platform": "XIANYU",
+    "title": "万代 真骨雕 SHF 假面骑士凯撒 真骨雕凯撒 Faiz55 5 全新未拆现货 非偏远包邮",
+    "price": 720,
+    "shipping": 0,
+    "condition": "全新",
+    "official": true,
+    "shopName": "缪缪书荒了",
+    "wantCount": 0,
+    "itemUrl": "https://www.goofish.com/item?id=1104559010042",
+    "area": "上海",
+    "shippingNote": "闲鱼列表不含运费，以商品页为准",
+    "fetchedAt": "2026-12-05 03:34",
+    "image": "models/live/1104559010042.jpg",
     "live": true
   },
   {
@@ -2913,7 +2931,7 @@ const ITEMS = [
     "itemUrl": "https://www.goofish.com/item?id=1093069628440",
     "area": "河南",
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
-    "fetchedAt": "2026-12-04 11:00",
+    "fetchedAt": "2026-12-05 03:34",
     "image": "models/live/1093069628440.jpg",
     "live": true
   },
@@ -2930,7 +2948,7 @@ const ITEMS = [
     "itemUrl": "https://www.goofish.com/item?id=985897782797",
     "area": "江苏",
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
-    "fetchedAt": "2026-12-04 11:00",
+    "fetchedAt": "2026-12-05 03:34",
     "image": "models/live/985897782797.jpg",
     "live": true
   },
@@ -3069,6 +3087,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/994748686598.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -3086,7 +3105,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-01 10:44",
     "image": "models/live/775280033096.jpg",
-    "carriedFrom": "2026-12-03 21:36",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -3104,7 +3123,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-01 10:44",
     "image": "models/live/946513725728.jpg",
-    "carriedFrom": "2026-12-03 21:36",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -3122,6 +3141,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1100118011602.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -3139,6 +3159,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1103344596268.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -3156,6 +3177,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1093540374375.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -3233,6 +3255,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/670362058059.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -3310,7 +3333,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-11-29 02:58",
     "image": "models/live/1101906459964.jpg",
-    "carriedFrom": "2026-12-03 21:36",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -3328,7 +3351,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-11-29 02:58",
     "image": "models/live/1102854414311.jpg",
-    "carriedFrom": "2026-12-03 21:36",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -3346,7 +3369,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-11-29 02:58",
     "image": "models/live/770522590464.jpg",
-    "carriedFrom": "2026-12-03 21:36",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -3364,6 +3387,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1104358074206.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -3381,6 +3405,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1104036725098.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -3398,6 +3423,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1105429701294.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -3415,7 +3441,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-02 17:23",
     "image": "models/live/1100186421463.jpg",
-    "carriedFrom": "2026-12-03 21:36",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -3433,7 +3459,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-02 17:23",
     "image": "models/live/1102583595132.jpg",
-    "carriedFrom": "2026-12-03 21:36",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -3451,6 +3477,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1067867035048.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -3468,6 +3495,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1061972848430.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -3485,6 +3513,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1104350182536.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -3502,6 +3531,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/935899850619.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -3591,7 +3621,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-02 17:23",
     "image": "models/live/1091124652636.jpg",
-    "carriedFrom": "2026-12-03 21:36",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -3609,6 +3639,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1090519555823.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -3686,7 +3717,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-11-30 03:20",
     "image": "models/live/1104131609552.jpg",
-    "carriedFrom": "2026-12-03 21:36",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -3704,6 +3735,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1104915669137.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -3721,6 +3753,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1102570547400.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -3738,6 +3771,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1096239334218.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -3755,6 +3789,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1100721782858.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -3772,7 +3807,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-11-27 15:33",
     "image": "models/live/1087902153444.jpg",
-    "carriedFrom": "2026-12-03 21:36",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -3790,7 +3825,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-11-27 15:33",
     "image": "models/live/1044003484031.jpg",
-    "carriedFrom": "2026-12-03 21:36",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -3808,7 +3843,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-11-27 15:33",
     "image": "models/live/1069973497096.jpg",
-    "carriedFrom": "2026-12-03 21:36",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -3874,18 +3909,18 @@ const ITEMS = [
   {
     "modelKey": "kuuga-shf-mighty",
     "platform": "XIANYU",
-    "title": "全新 万代 日版 SHF 假面骑士KUUGA 空我 升华全能 1.0 初版 红金 无运输箱  商品拍下后指哪拍哪，未拍下商品过多询问不再回复（确实回复不过来），商品不满意可不发货退款。  粉丝非偏远包普邮，定制纸箱打包 ",
-    "price": 252,
+    "title": "大通 假面骑士 SHF 惊异全能空我 真骨雕 黑金模型 特价清仓处理。无售后无售后！！   轻微瑕疵，肩甲掉了是通病，无售后！！介意勿拍！！！发货前会拍视频拍照片确认，发出不接受任何理由退货退款！！！会加纸箱打包发出，默",
+    "price": 138,
     "shipping": 0,
-    "condition": "全新",
+    "condition": "二手",
     "official": true,
-    "shopName": "一刻模玩上海店",
+    "shopName": "好便宜零件小店",
     "wantCount": 0,
-    "itemUrl": "https://www.goofish.com/item?id=1093343954813",
-    "area": "上海",
+    "itemUrl": "https://www.goofish.com/item?id=1005748585390",
+    "area": "广东",
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
-    "fetchedAt": "2026-12-04 11:00",
-    "image": "models/live/1093343954813.jpg",
+    "fetchedAt": "2026-12-05 03:34",
+    "image": "models/live/1005748585390.jpg",
     "live": true
   },
   {
@@ -3903,7 +3938,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-03 21:36",
     "image": "models/live/1098855965876.jpg",
-    "carriedFrom": "2026-12-03 21:36",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -4053,6 +4088,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1103343188377.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -4070,6 +4106,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1106538368594.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -4087,6 +4124,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1043743033858.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -4104,6 +4142,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1105047781531.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -4121,6 +4160,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1081348757017.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -4138,6 +4178,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/897673134882.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -4155,6 +4196,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/897750747312.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -4232,6 +4274,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1092963165420.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -4249,6 +4292,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1089970723962.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -4266,6 +4310,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1043391913954.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -4283,6 +4328,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1080470023495.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -4300,6 +4346,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1100565618111.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -4317,6 +4364,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/975889283977.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -4334,6 +4382,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/912321604796.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -4351,6 +4400,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/941846948008.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -4368,7 +4418,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-02 17:23",
     "image": "models/live/1103192242496.jpg",
-    "carriedFrom": "2026-12-03 21:36",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -4386,7 +4436,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-02 17:23",
     "image": "models/live/1066909991127.jpg",
-    "carriedFrom": "2026-12-03 21:36",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -4404,7 +4454,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-02 17:23",
     "image": "models/live/1105366440057.jpg",
-    "carriedFrom": "2026-12-03 21:36",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -4422,7 +4472,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-02 17:23",
     "image": "models/live/673089051757.jpg",
-    "carriedFrom": "2026-12-03 21:36",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -4440,6 +4490,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1094093282297.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -4457,6 +4508,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/902240976638.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -4546,6 +4598,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1105989608919.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -4623,13 +4676,30 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-01 10:44",
     "image": "models/live/994450866770.jpg",
-    "carriedFrom": "2026-12-03 21:36",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
     "modelKey": "ryuki-base",
     "platform": "XIANYU",
-    "title": "再版真骨雕龙骑 ，仅拆，无缺损中古二手，顺丰到付",
+    "title": "万代真骨雕龙骑 再版，成色不错",
+    "price": 550,
+    "shipping": 0,
+    "condition": "二手",
+    "official": true,
+    "shopName": "乌漆小八",
+    "wantCount": 0,
+    "itemUrl": "https://www.goofish.com/item?id=1101404202497",
+    "area": "广西",
+    "shippingNote": "闲鱼列表不含运费，以商品页为准",
+    "fetchedAt": "2026-12-05 03:34",
+    "image": "models/live/1101404202497.jpg",
+    "live": true
+  },
+  {
+    "modelKey": "ryuki-base",
+    "platform": "XIANYU",
+    "title": "再版真骨雕龙骑 ，仅拆， 无缺损 中古二手， 顺丰到付",
     "price": 530,
     "shipping": 0,
     "condition": "仅开封",
@@ -4639,59 +4709,25 @@ const ITEMS = [
     "itemUrl": "https://www.goofish.com/item?id=1103100811135",
     "area": "河南",
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
-    "fetchedAt": "2026-12-04 11:00",
+    "fetchedAt": "2026-12-05 03:34",
     "image": "models/live/1103100811135.jpg",
     "live": true
   },
   {
     "modelKey": "ryuki-base",
     "platform": "XIANYU",
-    "title": "SHF真骨雕龙骑，仅拆，无缺损 中古二手，介意二手的慎拍不刀不包，顺丰到付需要细节图的可以私聊～",
-    "price": 540,
-    "shipping": 0,
-    "condition": "仅开封",
-    "official": true,
-    "shopName": "星次元模玩社",
-    "wantCount": 0,
-    "itemUrl": "https://www.goofish.com/item?id=1106227588499",
-    "area": "江苏",
-    "shippingNote": "闲鱼列表不含运费，以商品页为准",
-    "fetchedAt": "2026-12-04 11:00",
-    "image": "models/live/1106227588499.jpg",
-    "live": true
-  },
-  {
-    "modelKey": "ryuki-base",
-    "platform": "XIANYU",
-    "title": "再版龙骑真骨雕 仅拆无摆有防蹭膜所见所得，到手录开箱视频避免扯皮，售出不退不换",
-    "price": 549,
-    "shipping": 0,
-    "condition": "仅开封",
-    "official": true,
-    "shopName": "YYYY",
-    "wantCount": 0,
-    "itemUrl": "https://www.goofish.com/item?id=1100088907771",
-    "area": "河北",
-    "shippingNote": "闲鱼列表不含运费，以商品页为准",
-    "fetchedAt": "2026-12-04 11:00",
-    "image": "models/live/1100088907771.jpg",
-    "live": true
-  },
-  {
-    "modelKey": "ryuki-base",
-    "platform": "XIANYU",
-    "title": "现货 全新 万代 假面骑士真骨雕龙骑 SHf真骨雕系列 正版 3-7天平台直发无售后不支持退换急要慎拍全新未拆封 包邮不包运损中奖 全新发货，避免纠纷默认盒损 盒控勿扰",
-    "price": 575,
+    "title": "全新现货  龙骑真骨雕  假面骑士龙骑  包邮非偏远地区 只保全新未拆封不保中奖瑕疵售出不退不换",
+    "price": 590,
     "shipping": 0,
     "condition": "全新",
     "official": true,
-    "shopName": "楚d凌毅",
+    "shopName": "奔跑牛牛",
     "wantCount": 0,
-    "itemUrl": "https://www.goofish.com/item?id=1089173811276",
-    "area": "四川",
+    "itemUrl": "https://www.goofish.com/item?id=1105678297748",
+    "area": "广东",
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
-    "fetchedAt": "2026-12-04 11:00",
-    "image": "models/live/1089173811276.jpg",
+    "fetchedAt": "2026-12-05 03:34",
+    "image": "models/live/1105678297748.jpg",
     "live": true
   },
   {
@@ -4707,93 +4743,25 @@ const ITEMS = [
     "itemUrl": "https://www.goofish.com/item?id=1098978118717",
     "area": "福建",
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
-    "fetchedAt": "2026-12-04 11:00",
+    "fetchedAt": "2026-12-05 03:34",
     "image": "models/live/1098978118717.jpg",
     "live": true
   },
   {
     "modelKey": "ryuki-base",
     "platform": "XIANYU",
-    "title": "（顺丰包邮）现货万代 SHF 龙骑 基础形态 真骨雕 平成假 面骑士 城户真司 手办版本随机，介意勿拍不经我手，默认盒损，顺丰包邮平台直发只包全新未拆，中奖自负售出不退不换，拒绝到手刀",
-    "price": 580,
+    "title": "现货 全新 万代 假面骑士真骨雕龙骑 SHf真骨雕系列 正版 3-7天平台直发无售后不支持退换急要慎拍全新未拆封 包邮不包运损中奖 全新发货，避免纠纷默认盒损 盒控勿扰",
+    "price": 572,
     "shipping": 0,
     "condition": "全新",
     "official": true,
-    "shopName": "Atopos",
+    "shopName": "楚d凌毅",
     "wantCount": 0,
-    "itemUrl": "https://www.goofish.com/item?id=1101479519799",
-    "area": "云南",
+    "itemUrl": "https://www.goofish.com/item?id=1089173811276",
+    "area": "四川",
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
-    "fetchedAt": "2026-12-04 11:00",
-    "image": "models/live/1101479519799.jpg",
-    "live": true
-  },
-  {
-    "modelKey": "ryuki-base",
-    "platform": "XIANYU",
-    "title": "万代 SHF真骨雕 假面骑士龙骑 正品 全新未拆封 下单后发货前会发实物图确认包邮 默认盒损 不包运损中奖",
-    "price": 600,
-    "shipping": 0,
-    "condition": "全新",
-    "official": true,
-    "shopName": "昂卜里卜瑞",
-    "wantCount": 0,
-    "itemUrl": "https://www.goofish.com/item?id=1086314385497",
-    "area": "安徽",
-    "shippingNote": "闲鱼列表不含运费，以商品页为准",
-    "fetchedAt": "2026-12-04 11:00",
-    "image": "models/live/1086314385497.jpg",
-    "live": true
-  },
-  {
-    "modelKey": "ryuki-base",
-    "platform": "XIANYU",
-    "title": "真骨雕龙骑再版，全新未拆，送一颗瑕疵备用头 未央区自提",
-    "price": 577,
-    "shipping": 0,
-    "condition": "全新",
-    "official": true,
-    "shopName": "天空爱笑的银鳕鱼",
-    "wantCount": 0,
-    "itemUrl": "https://www.goofish.com/item?id=1104350798777",
-    "area": "陕西",
-    "shippingNote": "闲鱼列表不含运费，以商品页为准",
-    "fetchedAt": "2026-12-04 11:00",
-    "image": "models/live/1104350798777.jpg",
-    "live": true
-  },
-  {
-    "modelKey": "ryuki-base",
-    "platform": "XIANYU",
-    "title": "万代 shf 龙骑真骨雕 成色：全新仅拆封 兄弟们就拆盒了，没拿出来玩儿，腰膜未动 非偏远包邮发货前给您看实拍 合适再发货#老板们价格虽有差异 但咱服务到位售出不退不换 谨慎呀老板们感兴趣老板您来看看，包您满意",
-    "price": 555,
-    "shipping": 0,
-    "condition": "全新",
-    "official": true,
-    "shopName": "逆袭的夏亚",
-    "wantCount": 0,
-    "itemUrl": "https://www.goofish.com/item?id=1104061014499",
-    "area": "江苏",
-    "shippingNote": "闲鱼列表不含运费，以商品页为准",
-    "fetchedAt": "2026-12-04 11:00",
-    "image": "models/live/1104061014499.jpg",
-    "live": true
-  },
-  {
-    "modelKey": "ryuki-base",
-    "platform": "XIANYU",
-    "title": "【粉丝顺丰包邮】 万代 真骨雕 龙骑代理 全配无损 成色好 全配好盒 编号1514 不出任何盒控！不出任何盒控！会尽力打包但是不接盒控！ 需要可以直接拍 盒子比较好 玩具并非工艺品 难免有细小瑕疵 放大镜玩家建议购买全新",
-    "price": 539,
-    "shipping": 0,
-    "condition": "全新",
-    "official": true,
-    "shopName": "西北模玩社",
-    "wantCount": 0,
-    "itemUrl": "https://www.goofish.com/item?id=1101758159174",
-    "area": "山东",
-    "shippingNote": "闲鱼列表不含运费，以商品页为准",
-    "fetchedAt": "2026-12-04 11:00",
-    "image": "models/live/1101758159174.jpg",
+    "fetchedAt": "2026-12-05 03:34",
+    "image": "models/live/1089173811276.jpg",
     "live": true
   },
   {
@@ -4809,59 +4777,8 @@ const ITEMS = [
     "itemUrl": "https://www.goofish.com/item?id=1080904174704",
     "area": "广东",
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
-    "fetchedAt": "2026-12-04 11:00",
+    "fetchedAt": "2026-12-05 03:34",
     "image": "models/live/1080904174704.jpg",
-    "live": true
-  },
-  {
-    "modelKey": "ryuki-base",
-    "platform": "XIANYU",
-    "title": "【全新现货顺丰包邮】万代魂 S.H.Figuarts 假面骑 士龙骑 真骨雕 真司  再版 代理版再版！！【有意者请看完以下实物照和介绍再来私聊，谢谢】！！！【仅一盒】！！【佛系出，请不要议价，议价均不回复，谢谢】！！【",
-    "price": 600,
-    "shipping": 0,
-    "condition": "全新",
-    "official": true,
-    "shopName": "小呆萌1+1",
-    "wantCount": 0,
-    "itemUrl": "https://www.goofish.com/item?id=1103876924065",
-    "area": "广东",
-    "shippingNote": "闲鱼列表不含运费，以商品页为准",
-    "fetchedAt": "2026-12-04 11:00",
-    "image": "models/live/1103876924065.jpg",
-    "live": true
-  },
-  {
-    "modelKey": "ryuki-base",
-    "platform": "XIANYU",
-    "title": "真骨雕 无双龙 龙骑契约兽 现货，全新未拆，普快包邮非偏远",
-    "price": 490,
-    "shipping": 0,
-    "condition": "全新",
-    "official": true,
-    "shopName": "尼古拉斯没6",
-    "wantCount": 0,
-    "itemUrl": "https://www.goofish.com/item?id=1071213939039",
-    "area": "天津",
-    "shippingNote": "闲鱼列表不含运费，以商品页为准",
-    "fetchedAt": "2026-12-04 11:00",
-    "image": "models/live/1071213939039.jpg",
-    "live": true
-  },
-  {
-    "modelKey": "ryuki-base",
-    "platform": "XIANYU",
-    "title": "包邮，现货万代  真骨雕，龙骑，基础形态 成品手办，全新未拆 ，中奖自负，爽快包邮",
-    "price": 585,
-    "shipping": 0,
-    "condition": "全新",
-    "official": true,
-    "shopName": "胡同解惑大师",
-    "wantCount": 0,
-    "itemUrl": "https://www.goofish.com/item?id=966769729327",
-    "area": "重庆",
-    "shippingNote": "闲鱼列表不含运费，以商品页为准",
-    "fetchedAt": "2026-12-04 11:00",
-    "image": "models/live/966769729327.jpg",
     "live": true
   },
   {
@@ -4877,25 +4794,161 @@ const ITEMS = [
     "itemUrl": "https://www.goofish.com/item?id=1067047573964",
     "area": "广东",
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
-    "fetchedAt": "2026-12-04 11:00",
+    "fetchedAt": "2026-12-05 03:34",
     "image": "models/live/1067047573964.jpg",
     "live": true
   },
   {
     "modelKey": "ryuki-base",
     "platform": "XIANYU",
-    "title": "现货包邮 万代 SHF 真骨雕 假面骑士 龙骑 2026年再 版 全新未拆 版本随机 默认无雪梨纸 不包盒损 默认盒损 盒控勿扰 不包官方出厂瑕疵 中奖自负 个人卖家无售后 非偏远普快包邮 售出不退不换",
+    "title": "万代 SHF真骨雕 假面骑士龙骑 正品 全新未拆封 下单后发货前会发实物图确认包邮 默认盒损 不包运损中奖",
     "price": 600,
     "shipping": 0,
     "condition": "全新",
     "official": true,
-    "shopName": "咔咔很卡",
+    "shopName": "昂卜里卜瑞",
     "wantCount": 0,
-    "itemUrl": "https://www.goofish.com/item?id=1070249859016",
+    "itemUrl": "https://www.goofish.com/item?id=1086314385497",
+    "area": "安徽",
+    "shippingNote": "闲鱼列表不含运费，以商品页为准",
+    "fetchedAt": "2026-12-05 03:34",
+    "image": "models/live/1086314385497.jpg",
+    "live": true
+  },
+  {
+    "modelKey": "ryuki-base",
+    "platform": "XIANYU",
+    "title": "万代 shf 龙骑真骨雕 成色：全新仅拆封 兄弟们就拆盒了，没拿出来玩儿，腰膜未动  非偏远包邮 发货前给您看实拍 合适再发货 #老板们价格虽有差异 但咱服务到位 售出不退不换 谨慎呀老板们 感兴趣老板您来看看，包您满意",
+    "price": 555,
+    "shipping": 0,
+    "condition": "全新",
+    "official": true,
+    "shopName": "逆袭的夏亚",
+    "wantCount": 0,
+    "itemUrl": "https://www.goofish.com/item?id=1104061014499",
+    "area": "江苏",
+    "shippingNote": "闲鱼列表不含运费，以商品页为准",
+    "fetchedAt": "2026-12-05 03:34",
+    "image": "models/live/1104061014499.jpg",
+    "live": true
+  },
+  {
+    "modelKey": "ryuki-base",
+    "platform": "XIANYU",
+    "title": "（顺丰包邮）现货万代 SHF 龙骑 基础形态 真骨雕 平成假 面骑士 城户真司 手办版本随机，介意勿拍不经我手，默认盒损，顺丰包邮平台直发只包全新未拆，中奖自负售出不退不换，拒绝到手刀",
+    "price": 580,
+    "shipping": 0,
+    "condition": "全新",
+    "official": true,
+    "shopName": "Atopos",
+    "wantCount": 0,
+    "itemUrl": "https://www.goofish.com/item?id=1101479519799",
+    "area": "云南",
+    "shippingNote": "闲鱼列表不含运费，以商品页为准",
+    "fetchedAt": "2026-12-05 03:34",
+    "image": "models/live/1101479519799.jpg",
+    "live": true
+  },
+  {
+    "modelKey": "ryuki-base",
+    "platform": "XIANYU",
+    "title": "【粉丝顺丰包邮】 万代 真骨雕 龙骑代理 全配无损 成色好 全配好盒 编号1514 不出任何盒控！不出任何盒控！会尽力打包但是不接盒控！ 需要可以直接拍 盒子比较好 玩具并非工艺品 难免有细小瑕疵 放大镜玩家建议购买全新",
+    "price": 539,
+    "shipping": 0,
+    "condition": "全新",
+    "official": true,
+    "shopName": "西北模玩社",
+    "wantCount": 0,
+    "itemUrl": "https://www.goofish.com/item?id=1101758159174",
+    "area": "山东",
+    "shippingNote": "闲鱼列表不含运费，以商品页为准",
+    "fetchedAt": "2026-12-05 03:34",
+    "image": "models/live/1101758159174.jpg",
+    "live": true
+  },
+  {
+    "modelKey": "ryuki-base",
+    "platform": "XIANYU",
+    "title": "万代 SHF 假面骑士龙骑 ryuki 真骨雕 日版全新无运输 只包全新 不包中奖标价非偏远地区包顺丰",
+    "price": 600,
+    "shipping": 0,
+    "condition": "全新",
+    "official": true,
+    "shopName": "骚话说给风听",
+    "wantCount": 0,
+    "itemUrl": "https://www.goofish.com/item?id=1104287658923",
+    "area": "北京",
+    "shippingNote": "闲鱼列表不含运费，以商品页为准",
+    "fetchedAt": "2026-12-05 03:34",
+    "image": "models/live/1104287658923.jpg",
+    "live": true
+  },
+  {
+    "modelKey": "ryuki-base",
+    "platform": "XIANYU",
+    "title": "包邮，现货万代  真骨雕，龙骑，基础形态 成品手办，全新未拆 ，中奖自负，爽快包邮",
+    "price": 585,
+    "shipping": 0,
+    "condition": "全新",
+    "official": true,
+    "shopName": "胡同解惑大师",
+    "wantCount": 0,
+    "itemUrl": "https://www.goofish.com/item?id=966769729327",
+    "area": "重庆",
+    "shippingNote": "闲鱼列表不含运费，以商品页为准",
+    "fetchedAt": "2026-12-05 03:34",
+    "image": "models/live/966769729327.jpg",
+    "live": true
+  },
+  {
+    "modelKey": "ryuki-base",
+    "platform": "XIANYU",
+    "title": "真骨雕龙骑再版，全新未拆，送一颗瑕疵备用头 未央区自提",
+    "price": 550,
+    "shipping": 0,
+    "condition": "全新",
+    "official": true,
+    "shopName": "天空爱笑的银鳕鱼",
+    "wantCount": 0,
+    "itemUrl": "https://www.goofish.com/item?id=1104350798777",
+    "area": "陕西",
+    "shippingNote": "闲鱼列表不含运费，以商品页为准",
+    "fetchedAt": "2026-12-05 03:34",
+    "image": "models/live/1104350798777.jpg",
+    "live": true
+  },
+  {
+    "modelKey": "ryuki-base",
+    "platform": "XIANYU",
+    "title": "现货即发 万代 SHF龙骑 真骨雕 假面骑士 龙骑  全新未 拆  有雪梨纸， 不包官方出厂瑕疵 中奖自负 个人卖家无售后  售出不退不换",
+    "price": 588,
+    "shipping": 0,
+    "condition": "全新",
+    "official": true,
+    "shopName": "奥特曼打小怪兽",
+    "wantCount": 0,
+    "itemUrl": "https://www.goofish.com/item?id=1081454036491",
+    "area": "浙江",
+    "shippingNote": "闲鱼列表不含运费，以商品页为准",
+    "fetchedAt": "2026-12-05 03:34",
+    "image": "models/live/1081454036491.jpg",
+    "live": true
+  },
+  {
+    "modelKey": "ryuki-shf",
+    "platform": "XIANYU",
+    "title": "万代 sic 极魂 faiz加速形态 巧爷 乾巧 假面骑士5 55 狼巧奥菲以诺 非shf 真骨雕卡利斯 电王 响鬼 龙骑  如图全配无损，关节手感好，售出不作退换，不接受瑕疵官到手刀等。",
+    "price": 148,
+    "shipping": 0,
+    "condition": "二手",
+    "official": true,
+    "shopName": "max丸劫",
+    "wantCount": 0,
+    "itemUrl": "https://www.goofish.com/item?id=1101373086781",
     "area": "广东",
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
-    "fetchedAt": "2026-12-04 11:00",
-    "image": "models/live/1070249859016.jpg",
+    "fetchedAt": "2026-12-05 03:34",
+    "image": "models/live/1101373086781.jpg",
     "live": true
   },
   {
@@ -4911,42 +4964,8 @@ const ITEMS = [
     "itemUrl": "https://www.goofish.com/item?id=1104505165842",
     "area": "宁夏",
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
-    "fetchedAt": "2026-12-04 11:00",
+    "fetchedAt": "2026-12-05 03:34",
     "image": "models/live/1104505165842.jpg",
-    "live": true
-  },
-  {
-    "modelKey": "ryuki-shf",
-    "platform": "XIANYU",
-    "title": "万代日版假面骑士龙骑 shf抉择者 东西如图所示二手物品售出 不退不换",
-    "price": 130,
-    "shipping": 0,
-    "condition": "二手",
-    "official": true,
-    "shopName": "圆気模玩",
-    "wantCount": 0,
-    "itemUrl": "https://www.goofish.com/item?id=1077831501660",
-    "area": "江苏",
-    "shippingNote": "闲鱼列表不含运费，以商品页为准",
-    "fetchedAt": "2026-12-04 11:00",
-    "image": "models/live/1077831501660.jpg",
-    "live": true
-  },
-  {
-    "modelKey": "ryuki-shf",
-    "platform": "XIANYU",
-    "title": "无货勿拍 顺丰包邮 万代 SHF 龙骑 真骨雕 假面骑士龙骑 基础形态 全新现货日版港版代理版随机发，可指定有就发全新未拆封，不包带雪梨纸顺丰包邮，福建发货，不包偏远地区不刀，盒况良好，不出盒控三无号勿扰拍下发货前会拍视",
-    "price": 578,
-    "shipping": 0,
-    "condition": "全新",
-    "official": true,
-    "shopName": "繁花入梦",
-    "wantCount": 0,
-    "itemUrl": "https://www.goofish.com/item?id=1099521102742",
-    "area": "福建",
-    "shippingNote": "闲鱼列表不含运费，以商品页为准",
-    "fetchedAt": "2026-12-04 11:00",
-    "image": "models/live/1099521102742.jpg",
     "live": true
   },
   {
@@ -4962,7 +4981,7 @@ const ITEMS = [
     "itemUrl": "https://www.goofish.com/item?id=1016030267253",
     "area": "广东",
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
-    "fetchedAt": "2026-12-04 11:00",
+    "fetchedAt": "2026-12-05 03:34",
     "image": "models/live/1016030267253.jpg",
     "live": true
   },
@@ -4981,7 +5000,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-02 17:23",
     "image": "models/live/1089109665913.jpg",
-    "carriedFrom": "2026-12-03 21:36",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -4999,7 +5018,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-02 17:23",
     "image": "models/live/1074855014222.jpg",
-    "carriedFrom": "2026-12-03 21:36",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -5017,6 +5036,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1041224025094.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -5034,6 +5054,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/689386808985.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -5051,6 +5072,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1103188106169.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -5068,6 +5090,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1087456753951.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -5085,6 +5108,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1035981860126.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -5102,6 +5126,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1041224025094.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -5119,6 +5144,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1106068960970.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -5136,6 +5162,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/689386808985.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -5153,7 +5180,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-11-30 03:20",
     "image": "models/live/1101996427275.jpg",
-    "carriedFrom": "2026-12-03 21:36",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -5171,6 +5198,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/961610993376.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -5188,6 +5216,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1094793147114.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -5205,6 +5234,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1099920812379.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -5222,6 +5252,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1099734368489.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -5239,6 +5270,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1086204418918.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -5316,6 +5348,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1100709103625.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -5333,6 +5366,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1104644448905.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -5350,6 +5384,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1044991255054.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -5367,6 +5402,7 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/989302582033.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   },
   {
@@ -5384,12 +5420,13 @@ const ITEMS = [
     "shippingNote": "闲鱼列表不含运费，以商品页为准",
     "fetchedAt": "2026-12-04 11:00",
     "image": "models/live/1000300525041.jpg",
+    "carriedFrom": "2026-12-04 11:00",
     "live": true
   }
 ];
 
 /* 真实抓取元信息；null 表示当前全部为参考样本 */
-const LIVE_META = {"fetchedAt": "2026-12-04 11:00", "count": 141, "models": 53, "carried": 23, "platforms": ["XIANYU"], "source": "XIANYU"};
+const LIVE_META = {"fetchedAt": "2026-12-05 03:34", "count": 138, "models": 53, "carried": 111, "platforms": ["XIANYU"], "source": "XIANYU"};
 
 /* 平台跳转：有真实商品页时直达商品，没有时按完整型号名做精确搜索。
    演示站的报价是离线样本，不含真实商品 ID，故不伪造商品详情链接。 */
